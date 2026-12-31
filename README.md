@@ -21,6 +21,6 @@ Subsampled to **102,000 complete raw single-end reads** (`SRR1039508`, mate 1):
 ![HISAT2 Alignment Breakdown](results/alignment_plot.png)
 
 ## Reproducibility
-- `scripts/03_hisat2.sh` — full paired-end loop script for all 8 samples in `metadata/samples.tsv`
-- `scripts/plot_alignment.R` — generates the alignment summary chart
-- `results/summaries/` — alignment summary text outputs
+- `scripts/03_hisat2.sh` - full paired-end loop script for all 8 samples in `metadata/samples.tsv`
+- `scripts/plot_alignment.R` - generates the alignment summary chart
+- `results/summaries/` - alignment summary text outputs
