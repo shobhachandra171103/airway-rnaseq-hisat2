@@ -1,6 +1,6 @@
 # Airway RNA-Seq Read Alignment with HISAT2
 
-Simple, memory-safe RNA-seq alignment pipeline built on WSL2 (Ubuntu 24.04, 7 GB RAM) using **HISAT2 v2.2.3** and **samtools v1.25**.
+Simple, memory-safe RNA-seq alignment pipeline built on WSL2 (Ubuntu 24.04, 16 GB RAM laptop, ~7 GB allocated to WSL2) using **HISAT2 v2.2.3** and **samtools v1.25**.
 
 ## Workflow
 1. Downloaded the prebuilt GRCh38 Ensembl index (`4.2 GB`, 8 `.ht2` files, `194` sequences).
