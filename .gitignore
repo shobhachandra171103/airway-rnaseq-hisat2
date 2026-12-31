@@ -1,0 +1,8 @@
+*.fastq.gz
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.ht2
+*.tar.gz
+reference/
